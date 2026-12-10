@@ -124,6 +124,14 @@ export const ASL_SIGNS = [
     icon: '🌟',
     tips: 'Give two thumbs up to the camera.'
   },
+  {
+    name: 'FUCK YOU',
+    category: 'Conversational',
+    badge: 'Static',
+    description: 'Middle finger extended upward with index, ring, and pinky fingers curled.',
+    icon: '🖕',
+    tips: 'Extend only your middle finger toward the camera.'
+  },
 
   // Practical Controls
   {

@@ -268,7 +268,8 @@ export class SentenceBuilder {
       'STOP': 'Please stop.',
       'WATER': 'Can I have some water?',
       'SORRY': 'I am sorry.',
-      'EXCELLENT': 'Excellent!'
+      'EXCELLENT': 'Excellent!',
+      'FUCK YOU': 'Fuck you!'
     };
 
     if (phraseMap[text.toUpperCase()]) {

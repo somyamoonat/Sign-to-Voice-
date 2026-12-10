@@ -408,6 +408,16 @@ export class GestureEngine {
       };
     }
 
+    // "FUCK YOU": Middle finger extended, index, ring, and pinky curled
+    if (middle.isExtended && !index.isExtended && !ring.isExtended && !pinky.isExtended) {
+      return {
+        text: 'FUCK YOU',
+        category: 'conversational',
+        confidence: 0.98,
+        description: 'Middle finger extended (Fuck you)'
+      };
+    }
+
     // "WATER": "W" handshape near chin/mouth area
     if (index.isExtended && middle.isExtended && ring.isExtended && !pinky.isExtended && landmarks[8].y < 0.35) {
       return {
